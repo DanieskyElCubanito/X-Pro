@@ -3,7 +3,7 @@ import WebApp from '@twa-dev/sdk';
 import DepositSection from '../components/portfolio/DepositSection';
 import ReinvestSection from '../components/portfolio/ReinvestSection';
 import WithdrawSection from '../components/portfolio/WithdrawSection';
-
+ 
 export default function PortfolioView({ userData, initialSection = 'deposit', onUpdate }) {
   const [activeSection, setActiveSection] = useState(initialSection || 'deposit');
   const [selectedNetwork, setSelectedNetwork] = useState('BEP20');
